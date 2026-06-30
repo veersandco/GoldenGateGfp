@@ -97,3 +97,6 @@ in `Team_Name, Seq_ID, Sequence` format.
 
 ## Contact
 Team GoldenGateGfp (GGG) — Nepal
+Nepoliyan Ghimire
+Golden Gate
+ghimirenepoliyan9@gmail.com
